@@ -1,0 +1,15 @@
+{
+    "customer": "akpandaddygabriel2002@gmail.com",
+    "coupon": "SAVE30",
+    "subtotal": 89.99,
+    "discount": 26.996999999999996,
+    "final_total": 62.992999999999995,
+    "items": [
+        {
+            "product_id": "PROD_10",
+            "name": "Mechanical Keyboard",
+            "quantity": 1,
+            "price": 89.99
+        }
+    ]
+}
